@@ -6,10 +6,13 @@ on:
 jobs:
   update:
     runs-on: self-hosted
+    timeout-minutes: 15
     steps:
       - name: update
         run: |
-          cd ~/code/yumu-docs 
-          git pull
-          git lfs pull
-          npm i && npm run docs:build
+          cd ~/code/yumu-docs
+          git fetch origin
+          git reset --hard origin/main
+          git clean -fd
+          npm ci
+          npm run docs:build
