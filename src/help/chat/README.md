@@ -1,6 +1,7 @@
 ---
 title: 聊天指令
-icon: comments
+shortTitle: 导航
+icon: compass
 order: 8
 date: 2023-08-30
 category: 指令

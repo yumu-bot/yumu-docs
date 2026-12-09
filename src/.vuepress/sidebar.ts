@@ -128,9 +128,7 @@ export default sidebar({
     {
       text: "维基",
       icon: "shapes",
-      prefix: "wiki/",
       link: "wiki/",
-      children: "structure",
     },
     {
       text: "关于",

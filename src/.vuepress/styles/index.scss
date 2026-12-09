@@ -7,3 +7,125 @@
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
 }
+
+// 帮助中心功能卡片：暗色模式下将单色图标渲染为主题色
+// 仅作用于带 .help-card 的功能卡片，不影响其他地方的 VPCard。
+$help-card-icons:
+  "angles-up",
+  "book-bookmark",
+  "bugs",
+  "chalkboard-user",
+  "chart-line",
+  "chart-pie",
+  "chart-simple",
+  "circle-info",
+  "clock",
+  "clock-rotate-left",
+  "comments",
+  "compass-drafting",
+  "desktop",
+  "dice",
+  "dumbbell",
+  "elevator",
+  "file-arrow-up",
+  "gamepad",
+  "guitar",
+  "hammer",
+  "handshake-simple",
+  "headphones",
+  "hippo",
+  "house-chimney-user",
+  "id-badge",
+  "id-card-clip",
+  "image",
+  "keyboard",
+  "link",
+  "list",
+  "list-check",
+  "list-ol",
+  "magnifying-glass",
+  "map",
+  "map-location-dot",
+  "medal",
+  "microphone",
+  "music",
+  "network-wired",
+  "pager",
+  "paw",
+  "pen",
+  "pen-nib",
+  "people-arrows",
+  "people-carry-box",
+  "people-group",
+  "play",
+  "plus",
+  "podcast",
+  "rainbow",
+  "ranking-star",
+  "rectangle-list",
+  "reply",
+  "rotate",
+  "scale-balanced",
+  "server",
+  "sliders",
+  "spinner",
+  "square-check",
+  "square-xmark",
+  "star-half-stroke",
+  "table-list",
+  "tent",
+  "tent-arrows-down",
+  "terminal",
+  "thumbs-up",
+  "trash",
+  "ungroup",
+  "user",
+  "user-clock",
+  "user-group",
+  "users",
+  "volume-down",
+  "wand-magic-sparkles",
+  "wheelchair"
+;
+
+.help-card {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 1rem;
+    width: 3em;
+    height: 3em;
+    transform: translateY(-50%);
+    background-color: var(--vp-c-accent);
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    pointer-events: none;
+    display: none;
+  }
+}
+
+[data-theme="dark"] {
+  .help-card {
+    .vp-card-logo {
+      opacity: 0;
+    }
+
+    &::before {
+      display: block;
+    }
+  }
+
+  @each $icon in $help-card-icons {
+    .help-card.help-icon-#{$icon}::before {
+      -webkit-mask-image: url("/assets/icon/icon-#{$icon}.svg");
+      mask-image: url("/assets/icon/icon-#{$icon}.svg");
+    }
+  }
+}
