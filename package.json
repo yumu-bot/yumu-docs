@@ -1,6 +1,6 @@
 {
   "name": "yumu-docs",
-  "version": "0.8.2",
+  "version": "0.9.0",
   "description": "yumubot help docs",
   "main": "index.js",
   "scripts": {
@@ -12,7 +12,7 @@
   "devDependencies": {
     "@vuepress/bundler-vite": "2.0.0-rc.30",
     "@vuepress/client": "2.0.0-rc.30",
-    "@vuepress/plugin-icon": "^2.0.0-rc.131",
+    "@vuepress/plugin-icon": "2.0.0-rc.132",
     "@vuepress/plugin-slimsearch": "2.0.0-rc.130",
     "sass-embedded": "^1.100.0",
     "vue": "^3.5.39",
@@ -24,7 +24,7 @@
   "dependencies": {
     "@vue/repl": "^4.1.1",
     "chart.js": "^4.4.0",
-    "echarts": "^5.4.3",
+    "echarts": "^6.1.0",
     "flowchart.ts": "^1.0.1",
     "mathjax-full": "^3.2.2",
     "plyr": "^3.7.8"
