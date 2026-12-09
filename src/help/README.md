@@ -74,28 +74,28 @@ function showNextMessage() {
 **最近更新**
 
 <VPCard
-  class="help-card help-icon-plus"
-  title="查询群谱面排行榜"
+  class="help-card help-icon-rectangle-list"
+  title="查询群组排行"
   desc="group leaderboard"
-  logo="./assets/icon/icon-plus.svg"
+  logo="./assets/icon/icon-rectangle-list.svg"
   link="./beatmap/groupleaderboard.md"
   background="rgba(200, 200, 200, 0.15)"
 />
 
 <VPCard
-  class="help-card help-icon-plus"
+  class="help-card help-icon-guitar"
   title="猜歌游戏"
   desc="guess"
-  logo="./assets/icon/icon-plus.svg"
+  logo="./assets/icon/icon-guitar.svg"
   link="./fun/guess.md"
   background="rgba(200, 200, 200, 0.15)"
 />
 
 <VPCard
-  class="help-card help-icon-plus"
-  title="查询玩家技巧 v6.1"
+  class="help-card help-icon-dumbbell"
+  title="查询玩家技巧"
   desc="skill"
-  logo="./assets/icon/icon-plus.svg"
+  logo="./assets/icon/icon-dumbbell.svg"
   link="./player/skill.md"
   background="rgba(200, 200, 200, 0.15)"
 />
@@ -186,7 +186,7 @@ function showNextMessage() {
 <VPCard
   class="help-card help-icon-pen-nib"
   title="自定指令"
-  desc="自定义横幅背景、卡片背景"
+  desc="自定义横幅背景、卡片背景与别名库"
   logo="./assets/icon/icon-pen-nib.svg"
   link="custom/"
   background="rgba(89, 80, 158, 0.15)"
@@ -204,10 +204,10 @@ function showNextMessage() {
 **其他**
 
 <VPCard
-  class="help-card help-icon-play"
-  title="筛选条件"
+  class="help-card help-icon-filter"
+  title="查询条件"
   desc="部分筛选器的语法"
-  logo="./assets/icon/icon-play.svg"
+  logo="./assets/icon/icon-filter.svg"
   link="../tips/field/filter.md"
   background="rgba(200, 200, 200, 0.15)"
 />

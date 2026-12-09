@@ -21,28 +21,28 @@ copyright: false
 **技巧列表**
 
 <VPCard
-  class="help-card help-icon-clock-rotate-left"
+  class="help-card help-icon-backward-fast"
   title="回溯"
   desc="复用同一群聊中留下的关键数据"
-  logo="./assets/icon/icon-clock-rotate-left.svg"
+  logo="./assets/icon/icon-backward-fast.svg"
   link="trace.md"
   background="rgba(59, 184, 120, 0.15)"
 />
 
 <VPCard
-  class="help-card help-icon-list"
+  class="help-card help-icon-socks"
   title="多值参数"
   desc="使用分隔符一次输入多个参数"
-  logo="./assets/icon/icon-list.svg"
+  logo="./assets/icon/icon-socks.svg"
   link="multiple.md"
   background="rgba(26, 187, 180, 0.15)"
 />
 
 <VPCard
-  class="help-card help-icon-scale-balanced"
+  class="help-card help-icon-people-robbery"
   title="玩家比较"
   desc="使用冒号比较两个玩家"
-  logo="./assets/icon/icon-scale-balanced.svg"
+  logo="./assets/icon/icon-people-robbery.svg"
   link="versus.md"
   background="rgba(67, 140, 202, 0.15)"
 />

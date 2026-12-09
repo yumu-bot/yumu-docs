@@ -11,9 +11,9 @@ copyright: false
 # 目录
 
 <VPCard
-  title="开发团队"
+  title="开发人员"
   desc="想要联系团队，请点这里"
-  logo="./assets/icon/icon-terminal.svg"
+  logo="./assets/icon/icon-code.svg"
   link="dev.md"
   background="rgba(242, 108, 79, 0.15)"
 />
@@ -21,7 +21,7 @@ copyright: false
 <VPCard
   title="反馈"
   desc="想要反馈功能，请点这里"
-  logo="./assets/icon/icon-gamepad.svg"
+  logo="./assets/icon/icon-share.svg"
   link="feedback.md"
   background="rgba(246, 142, 85, 0.15)"
 />

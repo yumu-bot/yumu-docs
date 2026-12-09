@@ -26,3 +26,12 @@ copyright: false
   link="custom.md"
   background="rgba(242, 108, 79, 0.15)"
 />
+
+<VPCard
+  class="help-card help-icon-book-bookmark"
+  title="共建别名库"
+  desc="alias / aa"
+  logo="./assets/icon/icon-book-bookmark.svg"
+  link="alias.md"
+  background="rgba(246, 142, 85, 0.15)"
+/>
