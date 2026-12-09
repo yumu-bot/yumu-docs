@@ -8,7 +8,7 @@ order: 1
 
 ::::: info 使用方法
 
-!oldavatar / oa / 获取旧版头像 ( ::address-card:: 玩家名)
+!oldavatar / o / 获取旧版头像 ( ::address-card:: 玩家名)
 
 :::: tabs
 
@@ -25,11 +25,11 @@ order: 1
 
 :::::
 
-![旧主页头像面板，指令：!oa 970](https://yumemuzi.s-ul.eu/yumu/MYOkR6U9)
+![旧主页头像面板，指令：!o 970](https://yumemuzi.s-ul.eu/yumu/MYOkR6U9)
 
 ::: tip 提示
 
-由于腾讯官方机器人对发送的图片数量有限制，因此无法在官方机器人下使用 !oa + 多个玩家名的形式获取多张图片。
+由于腾讯官方机器人对发送的图片数量有限制，因此无法在官方机器人下使用 !o + 多个玩家名的形式获取多张图片。
 
 :::
 

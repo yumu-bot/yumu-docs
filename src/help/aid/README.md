@@ -22,7 +22,7 @@ copyright: false
 <VPCard
   class="help-card help-icon-id-badge"
   title="获取旧版头像"
-  desc="oldavatar / oa"
+  desc="oldavatar / o"
   logo="./assets/icon/icon-id-badge.svg"
   link="oldavatar.md"
   background="rgba(242, 108, 79, 0.15)"
