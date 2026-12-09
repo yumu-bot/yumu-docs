@@ -46,6 +46,69 @@ export default sidebar({
               expanded: false,
               children: "structure"
           },
+          {
+              icon: "handshake-simple",
+              text: "比赛指令",
+              prefix: "tournament/",
+              link: "tournament/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
+          {
+              icon: "comments",
+              text: "聊天指令",
+              prefix: "chat/",
+              link: "chat/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
+          {
+              icon: "paw",
+              text: "娱乐指令",
+              prefix: "fun/",
+              link: "fun/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
+          {
+              icon: "wheelchair",
+              text: "辅助指令",
+              prefix: "aid/",
+              link: "aid/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
+          {
+              icon: "spinner",
+              text: "舞萌 & 中二指令",
+              prefix: "maimai/",
+              link: "maimai/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
+          {
+              icon: "pen-nib",
+              text: "自定指令",
+              prefix: "custom/",
+              link: "custom/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
+          {
+              icon: "object-ungroup",
+              text: "私服指令",
+              prefix: "privateserver/",
+              link: "privateserver/",
+              collapsible: true,
+              expanded: false,
+              children: "structure"
+          },
       ],
     },
      {

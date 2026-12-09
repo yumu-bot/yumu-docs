@@ -129,7 +129,7 @@ footer: Yumu Docs - 查询条件
 | MEH | 50、poor、小果、small droplet | mh、pr、sd | 整数或比率 |
 | MISS | 0、miss、不可、失误 | x、ms | 整数或比率 |
 | 漏大果 | miss fruit | mf | 整数 |
-| 漏中果 | miss drop                         | mp | 整数 |
+| 漏中果 | miss drop | mp | 整数 |
 | 漏果 | miss droplet | md | 整数 |
 | 模组 | mod | m | 二字符的字符串 |
 | 彩率 | rate | pm、q | 小数 |

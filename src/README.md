@@ -7,7 +7,7 @@ bgImage: /assets/image/menu-background-8.webp
 bgImageDark: /assets/image/menu-background-7.webp
 bgImageStyle:
   background-attachment: fixed
-heroText: 雨沐帮助文档 v0.8.2
+heroText: 雨沐帮助文档 v0.9.0
 heroFullScreen: true
 tagline: 专注于 osu! 信息显示的机器人
 actions:
